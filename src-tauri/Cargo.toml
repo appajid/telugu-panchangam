@@ -1,0 +1,16 @@
+[package]
+name = "telugu-panchangam"
+version = "0.2.0"
+description = "Telugu Amanta Drik Panchangam"
+edition = "2021"
+license = "AGPL-3.0-or-later"
+
+[lib]
+name = "telugu_panchangam_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }

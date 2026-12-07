@@ -1,0 +1,44 @@
+ .print-calendar{display:none;width:100%;color:#111;font-family:Inter,'Ramabhadra Plus',sans-serif;font-size:8.3pt;line-height:1.3}
+ .print-heading{display:flex;align-items:center;justify-content:space-between;gap:10mm;margin:0 0 3mm;padding:0 0 2mm;border-bottom:1pt solid #a34c0a}
+ .print-heading p{font-size:8.5pt;color:#444;margin:0 0 1mm}.print-heading h1{font-family:'Ramabhadra Plus',Inter,sans-serif;font-size:21pt;line-height:1.5;color:#111;margin:0}
+ .print-location{display:flex;flex-direction:column;align-items:flex-end;gap:1mm;font-size:8pt;line-height:1.5}.print-location strong{font-weight:700;color:#111}.print-location span{color:#333}
+ .print-profile{display:flex;justify-content:space-between;gap:5mm;font-size:8.5pt;line-height:1.6;margin-bottom:1.5mm}.print-vedic{font-size:8pt;line-height:1.6;margin-bottom:2mm}
+ .print-month-ranges{display:flex;flex-wrap:wrap;gap:1mm 6mm;font-size:8pt;line-height:1.6;margin-bottom:3mm}.print-month-ranges strong{font-weight:700;color:#111}
+ .print-calendar table{width:100%;table-layout:fixed;border-collapse:collapse;border:0.6pt solid #777;break-inside:auto}
+ .print-calendar thead{display:table-header-group}.print-calendar tr{break-inside:avoid;page-break-inside:avoid}
+ .print-calendar th{font-family:'Ramabhadra Plus',Inter,sans-serif;font-weight:700;font-size:11pt;line-height:1.6;padding:2mm 1mm;text-align:center;border:0.6pt solid #999;background:#eee;color:#111}
+ .print-calendar td{vertical-align:top;border:0.6pt solid #999;padding:1.6mm 2mm;height:24mm;color:#111;background:#fff}
+ .print-date{display:flex;align-items:baseline;gap:2mm;min-height:5.5mm;margin-bottom:1mm}.print-date>strong{font-family:Inter,'Ramabhadra Plus',sans-serif;font-size:14pt;line-height:1.2;font-weight:600}.print-date>span{font-size:7pt;color:#444}
+ .print-calendar td p{font-size:8pt;line-height:1.45;margin:0 0 .8mm;overflow-wrap:anywhere;color:#111}.print-calendar td p b{font-family:Inter,'Ramabhadra Plus',sans-serif;font-size:7.6pt;font-weight:500;white-space:normal}.print-calendar .print-varjyam{color:#444}.print-calendar .print-festival{font-size:7.7pt;font-weight:700;color:#7c3907;margin-top:1mm}
+ .print-calendar .print-empty{background:#f6f6f6}.print-calendar .print-sunday{color:#8a3d08}
+ .print-calendar.print-weeks-6 td{height:21mm;padding:1.3mm 1.6mm}.print-calendar.print-weeks-6 td p{font-size:7.5pt;line-height:1.35;margin-bottom:.6mm}.print-calendar.print-weeks-6 td p b{font-size:7.2pt}
+ .print-footer{display:flex!important;flex-direction:column;gap:1mm;border:0;margin:2mm 0 0;padding:0;font-size:7pt;color:#444;line-height:1.6}
+
+.print-calendar{display:none}.page-actions{display:flex;align-items:center;gap:10px}.print-button{display:inline-flex;align-items:center;gap:8px;padding:11px 17px;border:1px solid var(--line);background:var(--surface);border-radius:25px;font-size:12px;color:var(--ink)}.print-button:hover{border-color:var(--accent);color:var(--accent)}
+@media(max-width:580px){.page-actions{gap:7px}.print-button{padding:9px}.print-button>span{display:none}}
+@page{size:A4 portrait;margin:8mm}
+@media print{
+ .print-calendar{display:block!important}
+
+ :root,:root[data-theme=dark]{color-scheme:light;--ink:#111;--muted:#444;--subtle:#555;--accent:#a34c0a;--green:#a34c0a;--line:#aaa;--surface:#fff;--surface-alt:#f2f2f2;--page:#fff;--sidebar:#fff;--tint:#fff;--tint-border:#bbb}
+ html,body{background:#fff!important;color:#111!important;margin:0!important;padding:0!important;width:auto!important;min-width:0!important}
+ .app-shell.view-month{display:none!important}
+ .page-actions,.print-button,.loading-bar,.update-toast,.skip-link,.modal,.bottom-note,.calendar-system-switch,.festival-filter,.festival-controls,.calendar-toolbar,.site-footer-links{display:none!important}
+ .reference-card,.anga-card,.year-banner{box-shadow:none!important;background:#fff!important;color:#111!important}
+}
+
+.print-settings{display:grid;gap:18px}.print-settings>p{color:var(--muted);line-height:1.7;margin:0}.print-settings>label{display:grid;gap:8px}.print-settings select{width:100%;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);font:inherit}.print-settings .print-fit-setting{display:flex;align-items:center;justify-content:space-between;gap:16px}.print-fit-setting small{display:block;color:var(--muted);font-size:12px;margin-top:5px}.print-fit-setting input{width:20px;height:20px;accent-color:var(--accent)}.print-size-summary{display:grid;gap:8px;padding:15px;border:1px solid var(--line);border-radius:10px;font-size:13px}.print-size-summary small{color:var(--muted);line-height:1.7}.print-settings .primary-button{display:flex;gap:8px;align-items:center;justify-content:center}
+
+.print-brand-banner{display:flex;align-items:center;justify-content:center;width:100%;margin:0 0 3mm;background:#fff8e8;break-inside:avoid}.print-brand-banner img{display:block;width:100%;height:auto;object-fit:contain}.print-period{display:flex;align-items:center;justify-content:space-between;gap:3mm;flex-wrap:wrap;font-size:8.5pt;line-height:1.6;margin:0 0 3mm;padding:0 0 2mm;border-bottom:.5pt solid #aaa;color:#111}.print-period span{font-size:8pt}
+
+.print-range-settings{display:grid;gap:12px;padding:15px;border:1px solid var(--line);border-radius:10px}.print-range-settings legend{padding:0 7px}.print-range-settings label{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.print-range-settings input[type=month]{width:100%;font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--line);padding:10px;border-radius:8px}.print-range-settings small{font-size:12px;color:var(--muted);line-height:1.8}@media print{.print-calendar{break-after:page}.print-calendar:last-child{break-after:auto}}
+
+.print-range-month{display:flex;width:100%;gap:10px}.print-range-month select{min-width:0;flex:1}
+
+.print-calendar-content{margin-left:auto;margin-right:auto}
+
+/* Page margins are symmetric; the scaled calendar is centered beneath the banner. */
+.print-calendar{margin-left:auto;margin-right:auto}
+.print-brand-banner{margin-left:auto;margin-right:auto}
+.print-calendar-content{margin-left:auto;margin-right:auto}
+@media print{body{box-sizing:border-box}.print-calendar{max-width:100%}}

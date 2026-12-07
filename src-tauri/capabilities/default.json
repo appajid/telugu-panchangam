@@ -1,0 +1,1 @@
+{"identifier":"default","description":"Application window; no filesystem or shell commands exposed.","windows":["main"],"permissions":["core:default"]}

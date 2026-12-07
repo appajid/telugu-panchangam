@@ -1,0 +1,22 @@
+{
+  "profile": "telugu-amanta-drik-lahiri-v1",
+  "place": {
+    "id": "hyderabad",
+    "name": "హైదరాబాద్",
+    "english": "Hyderabad",
+    "latitude": 17.385,
+    "longitude": 78.4867,
+    "timeZone": "Asia/Kolkata",
+    "altitude": 0
+  },
+  "range": [
+    "2010-01-01",
+    "2110-12-31"
+  ],
+  "days": 36889,
+  "lunations": 1250,
+  "adhikaMonths": 38,
+  "omittedMonths": 0,
+  "seconds": 157,
+  "scope": "Exhaustive numerical invariants and angular transition roots at Hyderabad. This is not independent religious-rule certification."
+}

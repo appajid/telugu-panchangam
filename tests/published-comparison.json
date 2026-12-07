@@ -1,0 +1,142 @@
+[
+  {
+    "source": "drik",
+    "date": "2026-03-19",
+    "url": "https://www.drikpanchang.com/panchang/day-panchang.html?date=19%2F03%2F2026&geoname-id=1269843",
+    "retrieved": "2026-12-07",
+    "retrieval": "direct HTML",
+    "toleranceSeconds": 90,
+    "ends": {
+      "tithi": "2026-03-19T06:52+05:30",
+      "nakshatra": "2026-03-20T04:05+05:30",
+      "yoga": "2026-03-20T01:17+05:30",
+      "karana": "2026-03-19T06:52+05:30"
+    }
+  },
+  {
+    "source": "drik",
+    "date": "2026-06-21",
+    "url": "https://www.drikpanchang.com/panchang/day-panchang.html?date=21%2F06%2F2026&geoname-id=1269843",
+    "retrieved": "2026-12-07",
+    "retrieval": "direct HTML",
+    "toleranceSeconds": 90,
+    "ends": {
+      "tithi": "2026-06-21T15:20+05:30",
+      "nakshatra": "2026-06-21T09:31+05:30",
+      "yoga": "2026-06-21T11:21+05:30",
+      "karana": "2026-06-21T15:20+05:30"
+    }
+  },
+  {
+    "source": "drik",
+    "date": "2023-07-20",
+    "url": "https://www.drikpanchang.com/panchang/day-panchang.html?date=20%2F07%2F2023&geoname-id=1269843",
+    "retrieved": "2026-12-07",
+    "retrieval": "direct HTML",
+    "toleranceSeconds": 90,
+    "ends": {
+      "tithi": null,
+      "nakshatra": "2023-07-20T10:55+05:30",
+      "yoga": "2023-07-20T11:23+05:30",
+      "karana": "2023-07-20T17:43+05:30"
+    }
+  },
+  {
+    "source": "drik",
+    "date": "2026-12-07",
+    "url": "https://www.drikpanchang.com/panchang/day-panchang.html?date=07%2F12%2F2026&geoname-id=1269843",
+    "retrieved": "2026-12-07",
+    "retrieval": "direct HTML",
+    "toleranceSeconds": 90,
+    "ends": {
+      "tithi": "2026-12-08T04:12+05:30",
+      "nakshatra": "2026-12-07T15:48+05:30",
+      "yoga": "2026-12-07T07:47+05:30",
+      "karana": "2026-12-07T15:14+05:30"
+    }
+  },
+  {
+    "source": "prokerala",
+    "date": "2026-03-19",
+    "url": "https://www.prokerala.com/astrology/telugu-panchangam/2026-march-19.html?la=en&loc=1269843",
+    "retrieved": "2026-12-07",
+    "retrieval": "direct HTML",
+    "toleranceSeconds": 75,
+    "ends": {
+      "tithi": "2026-03-19T06:53+05:30",
+      "nakshatra": "2026-03-20T04:04+05:30",
+      "yoga": "2026-03-20T01:16+05:30",
+      "karana": "2026-03-19T06:53+05:30"
+    }
+  },
+  {
+    "source": "prokerala",
+    "date": "2026-06-21",
+    "url": "https://www.prokerala.com/astrology/telugu-panchangam/2026-june-21.html?la=en&loc=1269843",
+    "retrieved": "2026-12-07",
+    "retrieval": "direct HTML",
+    "toleranceSeconds": 75,
+    "ends": {
+      "tithi": "2026-06-21T15:20+05:30",
+      "nakshatra": "2026-06-21T09:31+05:30",
+      "yoga": "2026-06-21T11:21+05:30",
+      "karana": "2026-06-21T15:21+05:30"
+    }
+  },
+  {
+    "source": "prokerala",
+    "date": "2023-07-20",
+    "url": "https://www.prokerala.com/astrology/telugu-panchangam/2023-july-20.html?la=en&loc=1269843",
+    "retrieved": "2026-12-07",
+    "retrieval": "direct HTML",
+    "toleranceSeconds": 75,
+    "ends": {
+      "tithi": "2023-07-21T06:58+05:30",
+      "nakshatra": "2023-07-20T10:55+05:30",
+      "yoga": "2023-07-20T11:22+05:30",
+      "karana": "2023-07-20T17:44+05:30"
+    }
+  },
+  {
+    "source": "prokerala",
+    "date": "2026-12-07",
+    "url": "https://www.prokerala.com/astrology/telugu-panchangam/2026-december-07.html?la=en&loc=1269843",
+    "retrieved": "2026-12-07",
+    "retrieval": "direct HTML",
+    "toleranceSeconds": 75,
+    "ends": {
+      "tithi": "2026-12-08T04:12+05:30",
+      "nakshatra": "2026-12-07T15:48+05:30",
+      "yoga": "2026-12-07T07:46+05:30",
+      "karana": "2026-12-07T15:15+05:30"
+    }
+  },
+  {
+    "source": "mypanchang",
+    "date": "2026-12-07",
+    "url": "https://www.mypanchang.com/en/panchang/2026/12/07/loc/1269843",
+    "retrieved": "2026-12-07",
+    "retrieval": "indexed result; direct day page unavailable",
+    "toleranceSeconds": 60,
+    "ends": {
+      "tithi": "2026-12-08T04:12:45+05:30",
+      "nakshatra": "2026-12-07T15:47:42+05:30",
+      "yoga": "2026-12-07T07:45:56+05:30",
+      "karana": "2026-12-07T15:15:05+05:30"
+    }
+  },
+  {
+    "source": "mypanchang",
+    "date": "2026-03-19",
+    "url": "https://www.mypanchang.com/ugadi?locid=1269843&yr=2026",
+    "retrieved": "2026-12-07",
+    "retrieval": "indexed result; direct day page unavailable",
+    "toleranceSeconds": 60,
+    "ends": {
+      "tithi": "2026-03-19T06:53:11+05:30",
+      "nakshatra": null,
+      "yoga": null,
+      "karana": null
+    }
+  }
+]

@@ -1,0 +1,66 @@
+{
+  "method": "Independent native C Swiss Ephemeris versus WebAssembly: Lahiri ascendant, Moon and Mars; whole-sign houses.",
+  "passed": true,
+  "comparisons": [
+    {
+      "jd": 2448118.7083333335,
+      "latitude": 17.385,
+      "longitude": 78.4867,
+      "ascendant": 181.846272884308,
+      "moon": 48.929912515267,
+      "mars": 27.486892903937,
+      "d9": 6,
+      "actual": {
+        "ascendant": 181.84627288408888,
+        "moon": 48.92991251526687,
+        "mars": 27.486892903936628
+      },
+      "navamsaLagna": 6
+    },
+    {
+      "jd": 2448118.7083333335,
+      "latitude": 51.5074,
+      "longitude": -0.1278,
+      "ascendant": 119.928758776553,
+      "moon": 48.929912515267,
+      "mars": 27.486892903937,
+      "d9": 11,
+      "actual": {
+        "ascendant": 119.9287587763904,
+        "moon": 48.92991251526687,
+        "mars": 27.486892903936628
+      },
+      "navamsaLagna": 11
+    },
+    {
+      "jd": 2451545,
+      "latitude": 40.7128,
+      "longitude": -74.006,
+      "ascendant": 250.388761084213,
+      "moon": 199.470528960321,
+      "mars": 304.11008003976,
+      "d9": 3,
+      "actual": {
+        "ascendant": 250.38876108421255,
+        "moon": 199.47052896032176,
+        "mars": 304.1100800397597
+      },
+      "navamsaLagna": 3
+    },
+    {
+      "jd": 2461381.5,
+      "latitude": 16.5062,
+      "longitude": 80.648,
+      "ascendant": 217.892488532289,
+      "moon": 208.101162446855,
+      "mars": 129.81472790242,
+      "d9": 5,
+      "actual": {
+        "ascendant": 217.89248853270726,
+        "moon": 208.10116244685466,
+        "mars": 129.81472790242003
+      },
+      "navamsaLagna": 5
+    }
+  ]
+}

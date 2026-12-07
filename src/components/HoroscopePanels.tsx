@@ -1,0 +1,26 @@
+import {AshtakutaPanel} from './AshtakutaPanel';
+import {t} from '../i18n';
+import {rashis} from '../engine/daily-extras';
+import {time,type DisplaySettings} from '../format';
+import type {Horoscope,PairReview,ElectionSlot} from '../engine/horoscope';
+import type {BirthProfile} from '../engine/muhurtams';
+const checkLabels:Record<string,string>={'Natal Lagna distance':'Natal Lagna relation','Natal Navamsa distance':'Natal Navamsa relation','Selected Lagna':'Lagna selection','Navamsa lord':'Navamsa selection','Eighth house clear':'Ashtama Shuddhi','Moon placement':'Chandra Shuddhi','Lagna free of malefics':'Lagna free of malefics','Seventh house clear':'Saptama Shuddhi','Venus outside sixth':'Shukra Shashtha','Fourth house clear':'Chaturtha Shuddhi','Tenth house clear':'Dashama Shuddhi','Panchaka Rahita':'Panchaka Rahita'};
+export function HoroscopeTable({chart}:{chart:Horoscope}){
+ return <div className="horoscope-table"><p><strong>D1 · {t('Lagna')}: {t(rashis[chart.lagna])}</strong> · {chart.lagnaLongitude.toFixed(4)}°<br/><strong>D9 · {t('Navamsa')}: {t(rashis[chart.navamsaLagna])}</strong></p><div className="horoscope-scroll"><table><thead><tr><th>{t('Planet')}</th><th>{t('Longitude')}</th><th>D1</th><th>{t('House')}</th><th>D9</th><th>{t('House')}</th></tr></thead><tbody>{chart.planets.map(p=><tr key={p.name}><th>{t(p.name)}</th><td>{p.longitude.toFixed(4)}°</td><td>{t(rashis[p.sign])}</td><td>{p.house}</td><td>{t(rashis[p.navamsa])}</td><td>{p.navamsaHouse}</td></tr>)}</tbody></table></div></div>;
+}
+export function NatalHoroscope({chart}:{chart:Horoscope}){
+ return <details className="natal-horoscope"><summary>{t('Horoscope')} · D1 / D9</summary><HoroscopeTable chart={chart}/><h4>{t('Kuja placements')}</h4>{(['lagna','moon','venus'] as const).map(anchor=><p key={anchor} className={chart.kuja[anchor].pattern?'horoscope-review':''}>{t(anchor==='lagna'?'Lagna':anchor==='moon'?'Moon':'Venus')} · {t('House')} {chart.kuja[anchor].house} · {t(chart.kuja[anchor].pattern?'Pattern present':'No listed pattern')}</p>)}<small>{t('Kuja exceptions are shown in the pair review.')}</small></details>;
+}
+export function PairHoroscope({pair,profiles,orientation,changeOrientation}:{pair:PairReview;profiles:BirthProfile[];orientation?:0|1;changeOrientation?:(v:0|1)=>void}){
+ const status=(flag:boolean)=><span className={flag?'horoscope-review':'horoscope-neutral'}>{t(flag?'Pattern present':'No listed pattern')}</span>;
+ return <section className="reference-card pair-horoscope"><h3>{t('Pair review')} · {profiles[0].name} / {profiles[1].name}</h3><AshtakutaPanel pair={pair} names={profiles.slice(0,2).map(p=>p.name)} orientation={orientation} changeOrientation={changeOrientation}/><dl><div><dt>{t('Nadi')}</dt><dd>{pair.nadi.map(n=>t(['Adi','Madhya','Antya'][n])).join(' / ')} · {status(pair.sameNadi)}</dd></div><div><dt>{t('Gana')}</dt><dd>{pair.gana.map(n=>t(['Deva','Manushya','Rakshasa'][n])).join(' / ')}</dd></div><div><dt>{t('Rajju')}</dt><dd>{pair.rajju.map(n=>t(['Pada','Kati','Nabhi','Kantha','Shiro'][n])).join(' / ')} · {status(pair.sameRajju)}</dd></div><div><dt>{t('Bhakoot')}</dt><dd>{pair.bhakoot.join(' / ')} · {status(pair.bhakootPattern)}</dd></div><div><dt>{t('Vedha')}</dt><dd>{status(pair.vedha)}</dd></div><div><dt>{t('Tarabalam')}</dt><dd>{pair.tara.join(' / ')}</dd></div><div><dt>{t('Kuja placements')}</dt><dd>{profiles.slice(0,2).map((p,i)=><p key={i}>{p.name}: {status(pair.kujaPattern[i])}</p>)}</dd></div></dl></section>;
+}
+export function ReviewChart({review,tz,date,display}:{review?:{at:number;chart:Horoscope;checks:import('../engine/horoscope').ElectionCheck[]};tz:string;date:string;display:DisplaySettings}){
+ if(!review)return null;
+ return <section className="notice"><strong>{t('Needs chart review')}</strong><p>{t('No qualified start window')}</p><details><summary>{t('Chart at midpoint')} · {t(time(review.at,tz,{...display,seconds:true},date))}</summary><ul>{review.checks.map(c=><li key={c.key}>{c.pass?'✓':'○'} {t(checkLabels[c.key]??c.key)}{c.counts?` · ${c.counts.join(' / ')}`:''}{c.exception&&<> · {t(c.exception)}</>}</li>)}</ul><HoroscopeTable chart={review.chart}/></details></section>;
+}
+export function StartWindows({slots,tz,date,display,names}:{slots:ElectionSlot[];tz:string;date:string;display:DisplaySettings;names:string[]}){
+ if(!slots.length)return null;
+ const fmt=(jd:number)=>t(time(jd,tz,{...display,seconds:true},date));
+ return <section className="election-starts"><h4>{t('Start windows')}</h4><small>{t('Charts apply to the start time.')}</small>{slots.map(slot=><details key={slot.start}><summary><strong>{fmt(slot.start)} – {fmt(slot.end)}</strong><span>{t('Lagna')}: {t(rashis[slot.chart.lagna])} · D9: {t(rashis[slot.chart.navamsaLagna])}</span></summary><p>{t('Chart at midpoint')}: {fmt((slot.start+slot.end)/2)}</p><ul>{slot.checks.map(c=><li key={c.key}>✓ {t(checkLabels[c.key]??c.key)}{c.counts?` · ${c.counts.join(' / ')}`:''}{c.exception&&<> · {t(c.exception)}</>}</li>)}</ul><p>{t("Transit counts (role-specific review)")}</p>{slot.transits.map((p,i)=><p key={i}>{names[i]} · {t("Suryabalam")} {p.sun} · {t("Gurubalam")} {p.jupiter}</p>)}<HoroscopeTable chart={slot.chart}/></details>)}</section>;
+}

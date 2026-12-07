@@ -1,0 +1,14 @@
+import {readFile,writeFile} from 'node:fs/promises';
+import {createSwissEph} from '@kuntay/swisseph';
+import {PanchangEngine} from '../src/engine/panchang';
+import {places,type AngaKind} from '../src/engine/types';
+import {fromJd} from '../src/engine/dates';
+import fixtures from '../tests/published-comparison.json';
+const files=Object.fromEntries(await Promise.all(['sepl_18.se1','semo_18.se1'].map(async name=>[name,new Uint8Array(await readFile(`public/ephe/${name}`))])));
+const engine=new PanchangEngine(await createSwissEph({files}));
+const comparisons=fixtures.map(ref=>{const day=engine.calculate(ref.date,places[0]);return {...ref,results:Object.entries(ref.ends).filter(([,at])=>at!==null).map(([kind,at])=>{const jd=day.angas[kind as AngaKind][0].end,deltaSeconds=(fromJd(jd)-Date.parse(at!))/1000;return {kind,computedUTC:new Date(fromJd(jd)).toISOString(),deltaSeconds:Math.round(deltaSeconds*10)/10,withinTolerance:Math.abs(deltaSeconds)<=ref.toleranceSeconds};})};});
+const checks=comparisons.flatMap(c=>c.results),passed=checks.every(c=>c.withinTolerance);
+const report={retrieved:'2026-12-07',place:places[0],scope:'Four Hyderabad dates; Drik and Prokerala direct HTML; MyPanchang indexed seconds-resolution results on two dates (direct requests refused). Tolerances accommodate published precision and unreported settings, and do not certify accuracy or independent astronomical provenance.',passed,checks:checks.length,maxAbsoluteDifferenceSeconds:Math.round(Math.max(...checks.map(c=>Math.abs(c.deltaSeconds)))*10)/10,comparisons};
+await writeFile('docs/published-comparison.json',JSON.stringify(report,null,2)+'\n');
+console.log(`${checks.length} published boundary comparisons: ${passed?'passed':'FAILED'}; maximum difference ${report.maxAbsoluteDifferenceSeconds}s.`);
+if(!passed)process.exitCode=1;

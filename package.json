@@ -1,0 +1,65 @@
+{
+  "name": "telugu-panchangam",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "license": "AGPL-3.0-or-later",
+  "scripts": {
+    "dev": "npm run source && vite --host 127.0.0.1",
+    "build": "tsc -b && npm run source && vite build && node scripts/build-offline.mjs",
+    "preview": "vite preview --host 127.0.0.1",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "prepare:assets": "node scripts/prepare-assets.mjs",
+    "postinstall": "node scripts/prepare-assets.mjs",
+    "source": "node scripts/package-source.mjs",
+    "verify:native": "node scripts/verify-native.mjs",
+    "mobile:sync": "npm run build && cap sync",
+    "android": "cap open android",
+    "ios": "cap open ios",
+    "desktop:dev": "tauri dev",
+    "desktop:build": "tauri build",
+    "release:package": "node scripts/package-release.mjs",
+    "validate:century": "esbuild scripts/validate-century.ts --bundle --platform=node --format=esm --packages=external --outfile=work/validate-century.mjs && node work/validate-century.mjs",
+    "audit:locales": "esbuild scripts/audit-locales.ts --bundle --platform=node --format=esm --packages=external --outfile=work/audit-locales.mjs && node work/audit-locales.mjs",
+    "compare:published": "esbuild scripts/compare-published.ts --bundle --platform=node --format=esm --packages=external --outfile=work/compare-published.mjs && node work/compare-published.mjs",
+    "release:cpanel": "node scripts/package-cpanel.mjs",
+    "verify:horoscope": "esbuild scripts/verify-horoscope.ts --bundle --platform=node --format=esm --packages=external --outfile=work/verify-horoscope.mjs && node work/verify-horoscope.mjs"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.1.0",
+    "@capacitor/core": "^9.1.0",
+    "@capacitor/ios": "^9.1.0",
+    "@js-temporal/polyfill": "^0.5.1",
+    "@kuntay/swisseph": "0.2.2",
+    "@kuntay/swisseph-data": "0.2.2",
+    "lucide-react": "^0.468.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.1.0",
+    "@playwright/test": "^1.57.0",
+    "@tauri-apps/cli": "^2.13.0",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "fflate": "^0.8.3",
+    "typescript": "^5.9.0",
+    "vite": "^7.0.0",
+    "vitest": "^5.1.2"
+  },
+  "overrides": {
+    "tar": "^8.1.3"
+  },
+  "author": "Appaji Ambarisha Darbha",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/appajid/telugu-panchangam.git"
+  },
+  "homepage": "https://github.com/appajid/telugu-panchangam",
+  "bugs": {
+    "url": "https://github.com/appajid/telugu-panchangam/issues"
+  }
+}

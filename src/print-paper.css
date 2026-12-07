@@ -1,0 +1,213 @@
+@page print-a4-portrait{size:210mm 297mm;margin:8mm}
+.print-calendar.paper-a4.orientation-portrait{page:print-a4-portrait;width:194mm}
+@page print-a4-landscape{size:297mm 210mm;margin:8mm}
+.print-calendar.paper-a4.orientation-landscape{page:print-a4-landscape;width:281mm}
+@page print-a3-portrait{size:297mm 420mm;margin:8mm}
+.print-calendar.paper-a3.orientation-portrait{page:print-a3-portrait;width:281mm}
+@page print-a3-landscape{size:420mm 297mm;margin:8mm}
+.print-calendar.paper-a3.orientation-landscape{page:print-a3-landscape;width:404mm}
+@page print-a5-portrait{size:148mm 210mm;margin:8mm}
+.print-calendar.paper-a5.orientation-portrait{page:print-a5-portrait;width:132mm}
+@page print-a5-landscape{size:210mm 148mm;margin:8mm}
+.print-calendar.paper-a5.orientation-landscape{page:print-a5-landscape;width:194mm}
+@page print-b5-portrait{size:176mm 250mm;margin:8mm}
+.print-calendar.paper-b5.orientation-portrait{page:print-b5-portrait;width:160mm}
+@page print-b5-landscape{size:250mm 176mm;margin:8mm}
+.print-calendar.paper-b5.orientation-landscape{page:print-b5-landscape;width:234mm}
+@page print-letter-portrait{size:215.9mm 279.4mm;margin:8mm}
+.print-calendar.paper-letter.orientation-portrait{page:print-letter-portrait;width:199.9mm}
+@page print-letter-landscape{size:279.4mm 215.9mm;margin:8mm}
+.print-calendar.paper-letter.orientation-landscape{page:print-letter-landscape;width:263.4mm}
+@page print-legal-portrait{size:215.9mm 355.6mm;margin:8mm}
+.print-calendar.paper-legal.orientation-portrait{page:print-legal-portrait;width:199.9mm}
+@page print-legal-landscape{size:355.6mm 215.9mm;margin:8mm}
+.print-calendar.paper-legal.orientation-landscape{page:print-legal-landscape;width:339.6mm}
+@page print-tabloid-portrait{size:279.4mm 431.8mm;margin:8mm}
+.print-calendar.paper-tabloid.orientation-portrait{page:print-tabloid-portrait;width:263.4mm}
+@page print-tabloid-landscape{size:431.8mm 279.4mm;margin:8mm}
+.print-calendar.paper-tabloid.orientation-landscape{page:print-tabloid-landscape;width:415.8mm}
+.print-calendar.print-fit.orientation-landscape .print-calendar-content{width:281mm}.print-calendar.print-fit.orientation-portrait .print-calendar-content{width:194mm}
+.print-calendar.print-measure{display:block!important;position:fixed;left:-100000px;top:0;visibility:hidden;pointer-events:none}.print-calendar.print-measure .print-calendar-content{zoom:1!important}
+.print-calendar.print-scale-20 .print-calendar-content{zoom:0.2}
+.print-calendar.print-scale-21 .print-calendar-content{zoom:0.21}
+.print-calendar.print-scale-22 .print-calendar-content{zoom:0.22}
+.print-calendar.print-scale-23 .print-calendar-content{zoom:0.23}
+.print-calendar.print-scale-24 .print-calendar-content{zoom:0.24}
+.print-calendar.print-scale-25 .print-calendar-content{zoom:0.25}
+.print-calendar.print-scale-26 .print-calendar-content{zoom:0.26}
+.print-calendar.print-scale-27 .print-calendar-content{zoom:0.27}
+.print-calendar.print-scale-28 .print-calendar-content{zoom:0.28}
+.print-calendar.print-scale-29 .print-calendar-content{zoom:0.29}
+.print-calendar.print-scale-30 .print-calendar-content{zoom:0.3}
+.print-calendar.print-scale-31 .print-calendar-content{zoom:0.31}
+.print-calendar.print-scale-32 .print-calendar-content{zoom:0.32}
+.print-calendar.print-scale-33 .print-calendar-content{zoom:0.33}
+.print-calendar.print-scale-34 .print-calendar-content{zoom:0.34}
+.print-calendar.print-scale-35 .print-calendar-content{zoom:0.35}
+.print-calendar.print-scale-36 .print-calendar-content{zoom:0.36}
+.print-calendar.print-scale-37 .print-calendar-content{zoom:0.37}
+.print-calendar.print-scale-38 .print-calendar-content{zoom:0.38}
+.print-calendar.print-scale-39 .print-calendar-content{zoom:0.39}
+.print-calendar.print-scale-40 .print-calendar-content{zoom:0.4}
+.print-calendar.print-scale-41 .print-calendar-content{zoom:0.41}
+.print-calendar.print-scale-42 .print-calendar-content{zoom:0.42}
+.print-calendar.print-scale-43 .print-calendar-content{zoom:0.43}
+.print-calendar.print-scale-44 .print-calendar-content{zoom:0.44}
+.print-calendar.print-scale-45 .print-calendar-content{zoom:0.45}
+.print-calendar.print-scale-46 .print-calendar-content{zoom:0.46}
+.print-calendar.print-scale-47 .print-calendar-content{zoom:0.47}
+.print-calendar.print-scale-48 .print-calendar-content{zoom:0.48}
+.print-calendar.print-scale-49 .print-calendar-content{zoom:0.49}
+.print-calendar.print-scale-50 .print-calendar-content{zoom:0.5}
+.print-calendar.print-scale-51 .print-calendar-content{zoom:0.51}
+.print-calendar.print-scale-52 .print-calendar-content{zoom:0.52}
+.print-calendar.print-scale-53 .print-calendar-content{zoom:0.53}
+.print-calendar.print-scale-54 .print-calendar-content{zoom:0.54}
+.print-calendar.print-scale-55 .print-calendar-content{zoom:0.55}
+.print-calendar.print-scale-56 .print-calendar-content{zoom:0.56}
+.print-calendar.print-scale-57 .print-calendar-content{zoom:0.57}
+.print-calendar.print-scale-58 .print-calendar-content{zoom:0.58}
+.print-calendar.print-scale-59 .print-calendar-content{zoom:0.59}
+.print-calendar.print-scale-60 .print-calendar-content{zoom:0.6}
+.print-calendar.print-scale-61 .print-calendar-content{zoom:0.61}
+.print-calendar.print-scale-62 .print-calendar-content{zoom:0.62}
+.print-calendar.print-scale-63 .print-calendar-content{zoom:0.63}
+.print-calendar.print-scale-64 .print-calendar-content{zoom:0.64}
+.print-calendar.print-scale-65 .print-calendar-content{zoom:0.65}
+.print-calendar.print-scale-66 .print-calendar-content{zoom:0.66}
+.print-calendar.print-scale-67 .print-calendar-content{zoom:0.67}
+.print-calendar.print-scale-68 .print-calendar-content{zoom:0.68}
+.print-calendar.print-scale-69 .print-calendar-content{zoom:0.69}
+.print-calendar.print-scale-70 .print-calendar-content{zoom:0.7}
+.print-calendar.print-scale-71 .print-calendar-content{zoom:0.71}
+.print-calendar.print-scale-72 .print-calendar-content{zoom:0.72}
+.print-calendar.print-scale-73 .print-calendar-content{zoom:0.73}
+.print-calendar.print-scale-74 .print-calendar-content{zoom:0.74}
+.print-calendar.print-scale-75 .print-calendar-content{zoom:0.75}
+.print-calendar.print-scale-76 .print-calendar-content{zoom:0.76}
+.print-calendar.print-scale-77 .print-calendar-content{zoom:0.77}
+.print-calendar.print-scale-78 .print-calendar-content{zoom:0.78}
+.print-calendar.print-scale-79 .print-calendar-content{zoom:0.79}
+.print-calendar.print-scale-80 .print-calendar-content{zoom:0.8}
+.print-calendar.print-scale-81 .print-calendar-content{zoom:0.81}
+.print-calendar.print-scale-82 .print-calendar-content{zoom:0.82}
+.print-calendar.print-scale-83 .print-calendar-content{zoom:0.83}
+.print-calendar.print-scale-84 .print-calendar-content{zoom:0.84}
+.print-calendar.print-scale-85 .print-calendar-content{zoom:0.85}
+.print-calendar.print-scale-86 .print-calendar-content{zoom:0.86}
+.print-calendar.print-scale-87 .print-calendar-content{zoom:0.87}
+.print-calendar.print-scale-88 .print-calendar-content{zoom:0.88}
+.print-calendar.print-scale-89 .print-calendar-content{zoom:0.89}
+.print-calendar.print-scale-90 .print-calendar-content{zoom:0.9}
+.print-calendar.print-scale-91 .print-calendar-content{zoom:0.91}
+.print-calendar.print-scale-92 .print-calendar-content{zoom:0.92}
+.print-calendar.print-scale-93 .print-calendar-content{zoom:0.93}
+.print-calendar.print-scale-94 .print-calendar-content{zoom:0.94}
+.print-calendar.print-scale-95 .print-calendar-content{zoom:0.95}
+.print-calendar.print-scale-96 .print-calendar-content{zoom:0.96}
+.print-calendar.print-scale-97 .print-calendar-content{zoom:0.97}
+.print-calendar.print-scale-98 .print-calendar-content{zoom:0.98}
+.print-calendar.print-scale-99 .print-calendar-content{zoom:0.99}
+.print-calendar.print-scale-100 .print-calendar-content{zoom:1}
+.print-calendar.print-scale-101 .print-calendar-content{zoom:1.01}
+.print-calendar.print-scale-102 .print-calendar-content{zoom:1.02}
+.print-calendar.print-scale-103 .print-calendar-content{zoom:1.03}
+.print-calendar.print-scale-104 .print-calendar-content{zoom:1.04}
+.print-calendar.print-scale-105 .print-calendar-content{zoom:1.05}
+.print-calendar.print-scale-106 .print-calendar-content{zoom:1.06}
+.print-calendar.print-scale-107 .print-calendar-content{zoom:1.07}
+.print-calendar.print-scale-108 .print-calendar-content{zoom:1.08}
+.print-calendar.print-scale-109 .print-calendar-content{zoom:1.09}
+.print-calendar.print-scale-110 .print-calendar-content{zoom:1.1}
+.print-calendar.print-scale-111 .print-calendar-content{zoom:1.11}
+.print-calendar.print-scale-112 .print-calendar-content{zoom:1.12}
+.print-calendar.print-scale-113 .print-calendar-content{zoom:1.13}
+.print-calendar.print-scale-114 .print-calendar-content{zoom:1.14}
+.print-calendar.print-scale-115 .print-calendar-content{zoom:1.15}
+.print-calendar.print-scale-116 .print-calendar-content{zoom:1.16}
+.print-calendar.print-scale-117 .print-calendar-content{zoom:1.17}
+.print-calendar.print-scale-118 .print-calendar-content{zoom:1.18}
+.print-calendar.print-scale-119 .print-calendar-content{zoom:1.19}
+.print-calendar.print-scale-120 .print-calendar-content{zoom:1.2}
+.print-calendar.print-scale-121 .print-calendar-content{zoom:1.21}
+.print-calendar.print-scale-122 .print-calendar-content{zoom:1.22}
+.print-calendar.print-scale-123 .print-calendar-content{zoom:1.23}
+.print-calendar.print-scale-124 .print-calendar-content{zoom:1.24}
+.print-calendar.print-scale-125 .print-calendar-content{zoom:1.25}
+.print-calendar.print-scale-126 .print-calendar-content{zoom:1.26}
+.print-calendar.print-scale-127 .print-calendar-content{zoom:1.27}
+.print-calendar.print-scale-128 .print-calendar-content{zoom:1.28}
+.print-calendar.print-scale-129 .print-calendar-content{zoom:1.29}
+.print-calendar.print-scale-130 .print-calendar-content{zoom:1.3}
+.print-calendar.print-scale-131 .print-calendar-content{zoom:1.31}
+.print-calendar.print-scale-132 .print-calendar-content{zoom:1.32}
+.print-calendar.print-scale-133 .print-calendar-content{zoom:1.33}
+.print-calendar.print-scale-134 .print-calendar-content{zoom:1.34}
+.print-calendar.print-scale-135 .print-calendar-content{zoom:1.35}
+.print-calendar.print-scale-136 .print-calendar-content{zoom:1.36}
+.print-calendar.print-scale-137 .print-calendar-content{zoom:1.37}
+.print-calendar.print-scale-138 .print-calendar-content{zoom:1.38}
+.print-calendar.print-scale-139 .print-calendar-content{zoom:1.39}
+.print-calendar.print-scale-140 .print-calendar-content{zoom:1.4}
+.print-calendar.print-scale-141 .print-calendar-content{zoom:1.41}
+.print-calendar.print-scale-142 .print-calendar-content{zoom:1.42}
+.print-calendar.print-scale-143 .print-calendar-content{zoom:1.43}
+.print-calendar.print-scale-144 .print-calendar-content{zoom:1.44}
+.print-calendar.print-scale-145 .print-calendar-content{zoom:1.45}
+.print-calendar.print-scale-146 .print-calendar-content{zoom:1.46}
+.print-calendar.print-scale-147 .print-calendar-content{zoom:1.47}
+.print-calendar.print-scale-148 .print-calendar-content{zoom:1.48}
+.print-calendar.print-scale-149 .print-calendar-content{zoom:1.49}
+.print-calendar.print-scale-150 .print-calendar-content{zoom:1.5}
+.print-calendar.print-scale-151 .print-calendar-content{zoom:1.51}
+.print-calendar.print-scale-152 .print-calendar-content{zoom:1.52}
+.print-calendar.print-scale-153 .print-calendar-content{zoom:1.53}
+.print-calendar.print-scale-154 .print-calendar-content{zoom:1.54}
+.print-calendar.print-scale-155 .print-calendar-content{zoom:1.55}
+.print-calendar.print-scale-156 .print-calendar-content{zoom:1.56}
+.print-calendar.print-scale-157 .print-calendar-content{zoom:1.57}
+.print-calendar.print-scale-158 .print-calendar-content{zoom:1.58}
+.print-calendar.print-scale-159 .print-calendar-content{zoom:1.59}
+.print-calendar.print-scale-160 .print-calendar-content{zoom:1.6}
+.print-calendar.print-scale-161 .print-calendar-content{zoom:1.61}
+.print-calendar.print-scale-162 .print-calendar-content{zoom:1.62}
+.print-calendar.print-scale-163 .print-calendar-content{zoom:1.63}
+.print-calendar.print-scale-164 .print-calendar-content{zoom:1.64}
+.print-calendar.print-scale-165 .print-calendar-content{zoom:1.65}
+.print-calendar.print-scale-166 .print-calendar-content{zoom:1.66}
+.print-calendar.print-scale-167 .print-calendar-content{zoom:1.67}
+.print-calendar.print-scale-168 .print-calendar-content{zoom:1.68}
+.print-calendar.print-scale-169 .print-calendar-content{zoom:1.69}
+.print-calendar.print-scale-170 .print-calendar-content{zoom:1.7}
+.print-calendar.print-scale-171 .print-calendar-content{zoom:1.71}
+.print-calendar.print-scale-172 .print-calendar-content{zoom:1.72}
+.print-calendar.print-scale-173 .print-calendar-content{zoom:1.73}
+.print-calendar.print-scale-174 .print-calendar-content{zoom:1.74}
+.print-calendar.print-scale-175 .print-calendar-content{zoom:1.75}
+.print-calendar.print-scale-176 .print-calendar-content{zoom:1.76}
+.print-calendar.print-scale-177 .print-calendar-content{zoom:1.77}
+.print-calendar.print-scale-178 .print-calendar-content{zoom:1.78}
+.print-calendar.print-scale-179 .print-calendar-content{zoom:1.79}
+.print-calendar.print-scale-180 .print-calendar-content{zoom:1.8}
+.print-calendar.print-scale-181 .print-calendar-content{zoom:1.81}
+.print-calendar.print-scale-182 .print-calendar-content{zoom:1.82}
+.print-calendar.print-scale-183 .print-calendar-content{zoom:1.83}
+.print-calendar.print-scale-184 .print-calendar-content{zoom:1.84}
+.print-calendar.print-scale-185 .print-calendar-content{zoom:1.85}
+.print-calendar.print-scale-186 .print-calendar-content{zoom:1.86}
+.print-calendar.print-scale-187 .print-calendar-content{zoom:1.87}
+.print-calendar.print-scale-188 .print-calendar-content{zoom:1.88}
+.print-calendar.print-scale-189 .print-calendar-content{zoom:1.89}
+.print-calendar.print-scale-190 .print-calendar-content{zoom:1.9}
+.print-calendar.print-scale-191 .print-calendar-content{zoom:1.91}
+.print-calendar.print-scale-192 .print-calendar-content{zoom:1.92}
+.print-calendar.print-scale-193 .print-calendar-content{zoom:1.93}
+.print-calendar.print-scale-194 .print-calendar-content{zoom:1.94}
+.print-calendar.print-scale-195 .print-calendar-content{zoom:1.95}
+.print-calendar.print-scale-196 .print-calendar-content{zoom:1.96}
+.print-calendar.print-scale-197 .print-calendar-content{zoom:1.97}
+.print-calendar.print-scale-198 .print-calendar-content{zoom:1.98}
+.print-calendar.print-scale-199 .print-calendar-content{zoom:1.99}
+.print-calendar.print-scale-200 .print-calendar-content{zoom:2}
+
+.print-calendar.print-verify{display:block!important;position:fixed;left:-100000px;top:0;visibility:hidden;pointer-events:none}

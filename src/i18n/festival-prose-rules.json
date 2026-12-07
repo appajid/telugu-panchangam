@@ -1,0 +1,359 @@
+[
+  {
+    "source": "తెలుగు సంవత్సరాది; చైత్ర మాస శుక్ల పాడ్యమి.",
+    "kind": "lunar",
+    "month": 0,
+    "tithi": 0,
+    "notes": [
+      "newYear"
+    ]
+  },
+  {
+    "source": "చైత్ర మాస శుక్ల పాడ్యమి నుంచి వసంత నవరాత్రులు.",
+    "kind": "lunar",
+    "month": 0,
+    "tithi": 0,
+    "notes": [
+      "navaratri"
+    ]
+  },
+  {
+    "source": "చైత్ర మాస శుక్ల నవమి మధ్యాహ్న వ్యాప్తి.",
+    "kind": "lunar",
+    "month": 0,
+    "tithi": 8,
+    "notes": [
+      "midday"
+    ]
+  },
+  {
+    "source": "ఉత్తర భారత పద్ధతి: చైత్ర మాస పౌర్ణమి.",
+    "kind": "lunar",
+    "month": 0,
+    "tithi": 14,
+    "notes": [
+      "north"
+    ]
+  },
+  {
+    "source": "వైశాఖ మాస శుక్ల తదియ.",
+    "kind": "lunar",
+    "month": 1,
+    "tithi": 2,
+    "notes": []
+  },
+  {
+    "source": "వైశాఖ మాస శుక్ల చతుర్దశి సాయంకాల వ్యాప్తి.",
+    "kind": "lunar",
+    "month": 1,
+    "tithi": 13,
+    "notes": [
+      "evening"
+    ]
+  },
+  {
+    "source": "వైశాఖ మాస పౌర్ణమి.",
+    "kind": "lunar",
+    "month": 1,
+    "tithi": 14,
+    "notes": []
+  },
+  {
+    "source": "తెలుగు ఆచారం: వైశాఖ మాస బహుళ దశమి.",
+    "kind": "lunar",
+    "month": 1,
+    "tithi": 24,
+    "notes": [
+      "telugu"
+    ]
+  },
+  {
+    "source": "ఆషాఢ మాస శుక్ల విదియ.",
+    "kind": "lunar",
+    "month": 3,
+    "tithi": 1,
+    "notes": []
+  },
+  {
+    "source": "ఆషాఢ మాస పౌర్ణమి; వ్యాస పౌర్ణమి.",
+    "kind": "lunar",
+    "month": 3,
+    "tithi": 14,
+    "notes": [
+      "vyasa"
+    ]
+  },
+  {
+    "source": "శ్రావణ మాస శుక్ల పంచమి.",
+    "kind": "lunar",
+    "month": 4,
+    "tithi": 4,
+    "notes": []
+  },
+  {
+    "source": "శ్రావణ మాస పౌర్ణమి అపరాహ్న వ్యాప్తి; భద్రా ముహూర్తం వేరుగా నిర్ణయించాలి.",
+    "kind": "lunar",
+    "month": 4,
+    "tithi": 14,
+    "notes": [
+      "afternoon",
+      "bhadra"
+    ]
+  },
+  {
+    "source": "శ్రావణ మాస బహుళ అష్టమి నిశీథ వ్యాప్తి.",
+    "kind": "lunar",
+    "month": 4,
+    "tithi": 22,
+    "notes": [
+      "nishitha"
+    ]
+  },
+  {
+    "source": "భాద్రపద మాస శుక్ల తదియ.",
+    "kind": "lunar",
+    "month": 5,
+    "tithi": 2,
+    "notes": []
+  },
+  {
+    "source": "భాద్రపద మాస శుక్ల చవితి మధ్యాహ్న వ్యాప్తి.",
+    "kind": "lunar",
+    "month": 5,
+    "tithi": 3,
+    "notes": [
+      "midday"
+    ]
+  },
+  {
+    "source": "భాద్రపద మాస శుక్ల అష్టమి మధ్యాహ్న వ్యాప్తి.",
+    "kind": "lunar",
+    "month": 5,
+    "tithi": 7,
+    "notes": [
+      "midday"
+    ]
+  },
+  {
+    "source": "భాద్రపద మాస శుక్ల చతుర్దశి.",
+    "kind": "lunar",
+    "month": 5,
+    "tithi": 13,
+    "notes": []
+  },
+  {
+    "source": "భాద్రపద మాస అమావాస్య అపరాహ్న వ్యాప్తి.",
+    "kind": "lunar",
+    "month": 5,
+    "tithi": 29,
+    "notes": [
+      "afternoon"
+    ]
+  },
+  {
+    "source": "ఆశ్వయుజ మాస శుక్ల పాడ్యమి.",
+    "kind": "lunar",
+    "month": 6,
+    "tithi": 0,
+    "notes": []
+  },
+  {
+    "source": "ఆశ్వయుజ మాస శుక్ల అష్టమి.",
+    "kind": "lunar",
+    "month": 6,
+    "tithi": 7,
+    "notes": []
+  },
+  {
+    "source": "ఆశ్వయుజ మాస శుక్ల నవమి.",
+    "kind": "lunar",
+    "month": 6,
+    "tithi": 8,
+    "notes": []
+  },
+  {
+    "source": "ఆశ్వయుజ మాస శుక్ల దశమి అపరాహ్న వ్యాప్తి.",
+    "kind": "lunar",
+    "month": 6,
+    "tithi": 9,
+    "notes": [
+      "afternoon"
+    ]
+  },
+  {
+    "source": "ఆశ్వయుజ మాస పౌర్ణమి రాత్రి వ్యాప్తి.",
+    "kind": "lunar",
+    "month": 6,
+    "tithi": 14,
+    "notes": [
+      "night"
+    ]
+  },
+  {
+    "source": "ఆశ్వయుజ మాస బహుళ చవితి చంద్రోదయ వ్యాప్తి.",
+    "kind": "lunar",
+    "month": 6,
+    "tithi": 18,
+    "notes": [
+      "moonrise"
+    ]
+  },
+  {
+    "source": "ఆశ్వయుజ మాస బహుళ త్రయోదశి ప్రదోష వ్యాప్తి.",
+    "kind": "lunar",
+    "month": 6,
+    "tithi": 27,
+    "notes": [
+      "pradosha"
+    ]
+  },
+  {
+    "source": "ఆశ్వయుజ మాస బహుళ చతుర్దశి అరుణోదయ వ్యాప్తి.",
+    "kind": "lunar",
+    "month": 6,
+    "tithi": 28,
+    "notes": [
+      "arunodaya"
+    ]
+  },
+  {
+    "source": "ఆశ్వయుజ మాస అమావాస్య ప్రదోష వ్యాప్తి.",
+    "kind": "lunar",
+    "month": 6,
+    "tithi": 29,
+    "notes": [
+      "pradosha"
+    ]
+  },
+  {
+    "source": "కార్తీక మాస శుక్ల పాడ్యమి.",
+    "kind": "lunar",
+    "month": 7,
+    "tithi": 0,
+    "notes": []
+  },
+  {
+    "source": "కార్తీక మాస శుక్ల విదియ.",
+    "kind": "lunar",
+    "month": 7,
+    "tithi": 1,
+    "notes": []
+  },
+  {
+    "source": "కార్తీక మాస శుక్ల చవితి; తెలుగు ఆచారం.",
+    "kind": "lunar",
+    "month": 7,
+    "tithi": 3,
+    "notes": [
+      "telugu"
+    ]
+  },
+  {
+    "source": "కార్తీక మాస శుక్ల షష్ఠి సాయంకాల సూర్యార్ఘ్యం.",
+    "kind": "lunar",
+    "month": 7,
+    "tithi": 5,
+    "notes": [
+      "offering"
+    ]
+  },
+  {
+    "source": "కార్తీక మాస శుక్ల ద్వాదశి; ప్రాంతీయ ఆచారాలు మారవచ్చు.",
+    "kind": "lunar",
+    "month": 7,
+    "tithi": 11,
+    "notes": [
+      "regional"
+    ]
+  },
+  {
+    "source": "కార్తీక మాస పౌర్ణమి; దీపోత్సవం.",
+    "kind": "lunar",
+    "month": 7,
+    "tithi": 14,
+    "notes": [
+      "lamps"
+    ]
+  },
+  {
+    "source": "మార్గశిర మాస శుక్ల ఏకాదశి.",
+    "kind": "lunar",
+    "month": 8,
+    "tithi": 10,
+    "notes": []
+  },
+  {
+    "source": "మార్గశిర మాస పౌర్ణమి ప్రదోష వ్యాప్తి.",
+    "kind": "lunar",
+    "month": 8,
+    "tithi": 14,
+    "notes": [
+      "pradosha"
+    ]
+  },
+  {
+    "source": "మాఘ మాస శుక్ల పంచమి.",
+    "kind": "lunar",
+    "month": 10,
+    "tithi": 4,
+    "notes": []
+  },
+  {
+    "source": "మాఘ మాస శుక్ల సప్తమి.",
+    "kind": "lunar",
+    "month": 10,
+    "tithi": 6,
+    "notes": []
+  },
+  {
+    "source": "మాఘ మాస బహుళ చతుర్దశి నిశీథ వ్యాప్తి.",
+    "kind": "lunar",
+    "month": 10,
+    "tithi": 28,
+    "notes": [
+      "nishitha"
+    ]
+  },
+  {
+    "source": "ఫాల్గుణ మాస పౌర్ణమి ప్రదోష వ్యాప్తి ఆధారిత తేదీ; భద్రా మరియు ప్రాంతీయ ప్రత్యేక నియమాలు వేరుగా సమీక్షించాలి.",
+    "kind": "lunar",
+    "month": 11,
+    "tithi": 14,
+    "notes": [
+      "pradosha",
+      "holikaReview"
+    ]
+  },
+  {
+    "source": "సాధారణ ఉదయ పారణ విరామం లేదు; ప్రత్యేక ద్వాదశి నియమం వర్తిస్తుంది.",
+    "kind": "paranaMissing"
+  },
+  {
+    "source": "ధనుర్మాస శుక్ల ఏకాదశి.",
+    "kind": "dhanurmasa"
+  },
+  {
+    "source": "మకర సంక్రమణాన్ని అనుసరించే సౌర పండుగ.",
+    "kind": "makara"
+  },
+  {
+    "source": "మేష సంక్రమణ సౌర సంవత్సరాది.",
+    "kind": "mesha"
+  },
+  {
+    "source": "మేష సంక్రమణం తరువాతి సూర్యోదయం.",
+    "kind": "sunriseMesha"
+  },
+  {
+    "source": "శ్రావణ మాస పౌర్ణమికి ముందు లేదా అదే రోజు వచ్చే శుక్రవారం.",
+    "kind": "friday"
+  },
+  {
+    "source": "హోలికా దహనం తరువాతి రోజు; ప్రాంతీయ ఆచారాలు మారవచ్చు.",
+    "kind": "afterHolika"
+  },
+  {
+    "source": "సింహ సౌర మాసంలో సూర్యోదయ శ్రవణ నక్షత్రం.",
+    "kind": "onam"
+  }
+]

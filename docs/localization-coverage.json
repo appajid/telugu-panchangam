@@ -1,0 +1,104 @@
+{
+  "scope": "In-app explanatory/control catalogs and festival-rule descriptions. Proper names, international identifiers and supplied image lettering are preserved.",
+  "locales": [
+    {
+      "id": "hi",
+      "name": "हिन्दी",
+      "explanatoryEntries": 167,
+      "festivalRuleDescriptions": 47,
+      "untranslated": [],
+      "missingFestivalProse": [],
+      "muhurtaMatchingEntries": 140,
+      "missingMatching": [],
+      "editorialReview": "Native-speaker review pending; coverage checks do not certify linguistic accuracy."
+    },
+    {
+      "id": "ta",
+      "name": "தமிழ்",
+      "explanatoryEntries": 167,
+      "festivalRuleDescriptions": 47,
+      "untranslated": [],
+      "missingFestivalProse": [],
+      "muhurtaMatchingEntries": 140,
+      "missingMatching": [],
+      "editorialReview": "Native-speaker review pending; coverage checks do not certify linguistic accuracy."
+    },
+    {
+      "id": "kn",
+      "name": "ಕನ್ನಡ",
+      "explanatoryEntries": 167,
+      "festivalRuleDescriptions": 47,
+      "untranslated": [],
+      "missingFestivalProse": [],
+      "muhurtaMatchingEntries": 140,
+      "missingMatching": [],
+      "editorialReview": "Native-speaker review pending; coverage checks do not certify linguistic accuracy."
+    },
+    {
+      "id": "ml",
+      "name": "മലയാളം",
+      "explanatoryEntries": 167,
+      "festivalRuleDescriptions": 47,
+      "untranslated": [],
+      "missingFestivalProse": [],
+      "muhurtaMatchingEntries": 140,
+      "missingMatching": [],
+      "editorialReview": "Native-speaker review pending; coverage checks do not certify linguistic accuracy."
+    },
+    {
+      "id": "mr",
+      "name": "मराठी",
+      "explanatoryEntries": 167,
+      "festivalRuleDescriptions": 47,
+      "untranslated": [],
+      "missingFestivalProse": [],
+      "muhurtaMatchingEntries": 140,
+      "missingMatching": [],
+      "editorialReview": "Native-speaker review pending; coverage checks do not certify linguistic accuracy."
+    },
+    {
+      "id": "bn",
+      "name": "বাংলা",
+      "explanatoryEntries": 167,
+      "festivalRuleDescriptions": 47,
+      "untranslated": [],
+      "missingFestivalProse": [],
+      "muhurtaMatchingEntries": 140,
+      "missingMatching": [],
+      "editorialReview": "Native-speaker review pending; coverage checks do not certify linguistic accuracy."
+    },
+    {
+      "id": "gu",
+      "name": "ગુજરાતી",
+      "explanatoryEntries": 167,
+      "festivalRuleDescriptions": 47,
+      "untranslated": [],
+      "missingFestivalProse": [],
+      "muhurtaMatchingEntries": 140,
+      "missingMatching": [],
+      "editorialReview": "Native-speaker review pending; coverage checks do not certify linguistic accuracy."
+    },
+    {
+      "id": "pa",
+      "name": "ਪੰਜਾਬੀ",
+      "explanatoryEntries": 167,
+      "festivalRuleDescriptions": 47,
+      "untranslated": [],
+      "missingFestivalProse": [],
+      "muhurtaMatchingEntries": 140,
+      "missingMatching": [],
+      "editorialReview": "Native-speaker review pending; coverage checks do not certify linguistic accuracy."
+    },
+    {
+      "id": "or",
+      "name": "ଓଡ଼ିଆ",
+      "explanatoryEntries": 167,
+      "festivalRuleDescriptions": 47,
+      "untranslated": [],
+      "missingFestivalProse": [],
+      "muhurtaMatchingEntries": 140,
+      "missingMatching": [],
+      "editorialReview": "Native-speaker review pending; coverage checks do not certify linguistic accuracy."
+    }
+  ]
+}

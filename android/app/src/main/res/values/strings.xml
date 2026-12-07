@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">తెలుగు పంచాంగం</string>
+    <string name="title_activity_main">తెలుగు పంచాంగం</string>
+    <string name="package_name">org.telugupanchangam.app</string>
+    <string name="custom_url_scheme">org.telugupanchangam.app</string>
+</resources>
