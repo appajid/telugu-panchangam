@@ -10,6 +10,6 @@ async function add(path) {
  if(stat.isDirectory())for(const e of await readdir(path))await add(`${path}/${e}`);
  else entries[path]=[new Uint8Array(await readFile(path)),{mtime:new Date('2026-01-01T00:00:00Z')}];
 }
-for(const name of ['.gitignore','.github','src','scripts','tests','docs','third_party','src-tauri','android','ios','public','package.json','package-lock.json','tsconfig.json','vite.config.ts','playwright.config.ts','capacitor.config.ts','index.html','LICENSE','README.md','VALIDATION.md'])await add(name);
+for(const name of ['.gitignore','.gitattributes','.github','src','scripts','tests','docs','third_party','src-tauri','android','ios','public','package.json','package-lock.json','tsconfig.json','vite.config.ts','playwright.config.ts','capacitor.config.ts','index.html','LICENSE','README.md','VALIDATION.md'])await add(name);
 await writeFile('public/source.zip',zipSync(entries,{level:6}));
 console.log('AGPL application source archive prepared.');
